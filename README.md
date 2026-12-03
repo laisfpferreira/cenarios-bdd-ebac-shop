@@ -39,4 +39,4 @@ Esquema do Cenário: Validar o limite de quantidade por venda
 
 ---
 
-👩‍💻 **Laís Fernanda** · QA em formação pela EBAC
+👩‍💻 **Laís Fernanda** · QA em formação 
